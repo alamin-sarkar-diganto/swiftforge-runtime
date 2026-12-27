@@ -1,0 +1,107 @@
+{
+ "repo": "alamin-sarkar-diganto/swiftforge-runtime",
+ "cap_extracted_bytes": 2000000000,
+ "base_runtime": {
+  "tag": "runtime-v1",
+  "file": "swiftforge-runtime-debian13-arm64-v1.tar.gz",
+  "download": 163586228,
+  "extracted": 559816547,
+  "sha256": "1bec01a0a86c107620f6b59ff7e435e5654b324dd491357c5e3a29017e3b8332"
+ },
+ "components": {
+  "jdk17": {
+   "tag": "jdk17-v1",
+   "file": "swiftforge-jdk17-arm64-v1.tar.gz",
+   "download": 54864601,
+   "extracted": 83252341,
+   "sha256": "7c583eb85d3386d8c869630e94e1aa27282085ceca3c09d25f0190bf91ae3ff6",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/jdk17-v1/swiftforge-jdk17-arm64-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "gradle": {
+   "tag": "gradle-v1",
+   "file": "swiftforge-gradle-8.13-v1.tar.gz",
+   "download": 136901972,
+   "extracted": 151645130,
+   "sha256": "16e5bacce5d852b42934b91d3cdbb54ae6acf2068734bff285c1492e6eda8fe1",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/gradle-v1/swiftforge-gradle-8.13-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "sdk-platform": {
+   "tag": "sdk-platform-v1",
+   "file": "swiftforge-sdk-platform-36-v1.tar.gz",
+   "download": 51665024,
+   "extracted": 95374253,
+   "sha256": "aec0c7bd2dc31680710232bf0e0a01e88a487f73ec7e584ac0b893b0c12fadac",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/sdk-platform-v1/swiftforge-sdk-platform-36-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "build-tools": {
+   "tag": "build-tools-v1",
+   "file": "swiftforge-build-tools-36-arm64-v1.tar.gz",
+   "download": 17538786,
+   "extracted": 28357892,
+   "sha256": "196920276bbc359b8eae683df654c12ba139bfb7dabfeb419ed048fe20bc0c07",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/build-tools-v1/swiftforge-build-tools-36-arm64-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "platform-tools": {
+   "tag": "platform-tools-v1",
+   "file": "swiftforge-platform-tools-arm64-v1.tar.gz",
+   "download": 3656754,
+   "extracted": 10419253,
+   "sha256": "0e698943ffdb03096fa94d33b44eba66c104fa1ac239a0f7b20023c30ecebc40",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/platform-tools-v1/swiftforge-platform-tools-arm64-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "kotlin": {
+   "tag": "kotlin-v1",
+   "file": "swiftforge-kotlin-2.0.21-v1.tar.gz",
+   "download": 85658432,
+   "extracted": 93462551,
+   "sha256": "d98be186023d7bd6185cdd5c4122a7468c0e36cacc615b8ef57b456e04643eaf",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/kotlin-v1/swiftforge-kotlin-2.0.21-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "codex": {
+   "tag": "codex-v1",
+   "file": "swiftforge-codex-0.180.0-arm64-v1.tar.gz",
+   "download": 170937940,
+   "extracted": 436335632,
+   "sha256": "46c91dc410363b63e10d55a423a882e88be1be2864c52922bd62c61eaec53f9c",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/codex-v1/swiftforge-codex-0.180.0-arm64-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "opencode": {
+   "tag": "opencode-v1",
+   "file": "swiftforge-opencode-1.19.6-arm64-v1.tar.gz",
+   "download": 78454435,
+   "extracted": 212652065,
+   "sha256": "96689584429f2ca2e8aa36f0f54f0fd808b45b23516bf81e6c92bebd88e15e2b",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/opencode-v1/swiftforge-opencode-1.19.6-arm64-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  },
+  "dependency-cache": {
+   "tag": "dependency-cache-v1",
+   "file": "swiftforge-dependency-cache-v1.tar.gz",
+   "download": 25897137,
+   "extracted": 26000670,
+   "sha256": "cb0757056e22e0a35d62b89d22c69f029448c9f77152485a994944a0402dbb70",
+   "url": "https://github.com/alamin-sarkar-diganto/swiftforge-runtime/releases/download/dependency-cache-v1/swiftforge-dependency-cache-v1.tar.gz",
+   "assets_uploaded": false,
+   "note": "release created; asset upload blocked 401 uploads.github.com surrogate not registered"
+  }
+ },
+ "not_rehosted": {
+  "claude": "proprietary license, install via npm in runtime",
+  "antigravity": "proprietary license, not rehosted"
+ }
+}
